@@ -1,0 +1,12 @@
+# Node modules
+node_modules/
+service-account.json
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+
+
